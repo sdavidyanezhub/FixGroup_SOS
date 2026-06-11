@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- Favicon — ícono en la pestaña del navegador -->
+<link rel="icon" type="image/jpeg" href="img/Logo.jpg" />
+<link rel="apple-touch-icon" href="img/Logo.jpg" />
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FixGroup.SOS | Soluciones Tecnológicas</title>
+
+  <!-- Normalizar estilos base -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    integrity="sha512-Nhsc8F7dQ3o6YbS84oB9G3Qm8hMZQF2t4+v1JgL7rV2bqvAyWw4Qd1f7M7yN8fT2YcW6W6x6x6x6x6x6x6x6A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Íconos Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-S+8eQq8mKzXvQxXv8V3a1mX0W1m4cH2QdZ8k1Q2o6Wv2LJqvC4ZnO6s6fIyD5sY4Y1bKz5nGzQ4yC6Y1bJcYw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Animaciones AOS (Animate On Scroll) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    integrity="sha512-GYrn1zv2wq8wTBzR+o5QqfJv1cSx5V/0wV3Rk6Tq7z7P4sAq2Nwq0o0+6H9Gf+gYJtC0lq+L8i6E5X7fJd3WQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Hoja de estilos principal -->
+   <!-- Chart.js para gráficas de habilidades -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"
+  crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <link rel="stylesheet" href="styles.css" />
+
+  <meta name="description" content="FixGroup.SOS — Equipo de técnicos en sistemas: mantenimiento, desarrollo web y análisis de datos." />
+</head>
+
+<body>
+
+  <!-- ============================================
+       NAVBAR — barra de navegación fija
+  ============================================= -->
+  <header class="header">
+    <nav class="nav container">
+      <!-- Logo del equipo -->
+      <a href="#home" class="logo">
+  <img src="img/Logo.jpg" alt="FixGroup.SOS" class="logo__img" />
+  FixGroup<span>.SOS</span>
+</a>
+
+      <!-- Botón hamburguesa visible solo en móvil -->
+      <button id="btn-menu" class="btn-menu" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- Menú de navegación -->
+      <ul id="menu" class="menu">
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#about">Sobre nosotros</a></li>
+        <li><a href="#projects">Equipo y Servicios</a></li>
+        <li><a href="#proyectos-realizados">Nuestros Proyectos</a></li>
+        <li><a href="#contact">Contactanos ahora</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================
+         HERO — sección de presentación principal
+    ============================================= -->
+    <section id="home" class="hero container" data-aos="fade-up">
+      <div class="hero__text">
+        <h1>Somos <span>FixGroup.SOS</span></h1>
+        <p>Un equipo de tres técnicos en sistemas listos para resolver lo que necesites: desde mantenimiento físico hasta desarrollo de software y análisis de datos.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects"><i class="fa-solid fa-code"></i> Ver servicios</a>
+          <a class="btn outline" href="#contact"><i class="fa-solid fa-paper-plane"></i> Contáctanos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT — sobre nosotros
+    ============================================= -->
+    <section id="about" class="about container" data-aos="fade-up">
+      <h2>Sobre nosotros</h2>
+      <p>
+        Somos FixGroup.SOS, un equipo de tres técnicos en sistemas con habilidades complementarias.
+        Trabajamos en conjunto para ofrecer soluciones integrales y constantes: desde el hardware hasta el software,
+        pasando por el análisis y la gestión de datos.
+      </p>
+      <ul class="about__stats">
+        <li><i class="fa-solid fa-screwdriver-wrench"></i> Mantenimiento</li>
+        <li><i class="fa-solid fa-code"></i> Desarrollo</li>
+        <li><i class="fa-solid fa-database"></i> Análisis de datos</li>
+      </ul>
+
+      <!-- Organigrama del equipo -->
+<div class="org-wrap" data-aos="fade-up">
+  <h3 class="org-title"><i class="fa-solid fa-sitemap"></i> Organigrama del equipo</h3>
+  <img src="img/Organigrama.png" alt="Organigrama FixGroup.SOS" class="org-img" />
+</div>
+
+<!-- Calendario de disponibilidad semanal -->
+<div class="schedule-wrap" data-aos="fade-up">
+  <h3 class="org-title"><i class="fa-solid fa-calendar-check"></i> Disponibilidad calendaria</h3>
+  <div class="schedule">
+
+    <div class="schedule__day available">
+      <span class="day-name">Lun</span>
+      <span class="day-hours">10AM – 5PM</span>
+    </div>
+
+    <div class="schedule__day available">
+      <span class="day-name">Mar</span>
+      <span class="day-hours">10AM – 5PM</span>
+    </div>
+
+    <div class="schedule__day available">
+      <span class="day-name">Mié</span>
+      <span class="day-hours">10AM – 5PM</span>
+    </div>
+
+    <div class="schedule__day available">
+      <span class="day-name">Jue</span>
+      <span class="day-hours">10AM – 5PM</span>
+    </div>
+
+    <div class="schedule__day available">
+      <span class="day-name">Vie</span>
+      <span class="day-hours">10AM – 5PM</span>
+    </div>
+
+    <div class="schedule__day unavailable">
+      <span class="day-name">Sáb</span>
+      <span class="day-hours">No disponible</span>
+    </div>
+
+    <div class="schedule__day unavailable">
+      <span class="day-name">Dom</span>
+      <span class="day-hours">No disponible</span>
+    </div>
+
+  </div>
+</div>
+    </section>
+
+    <!-- ============================================
+         PROJECTS — equipo, conocimientos y proyectos
+    ============================================= -->
+    <section id="projects" class="projects container" data-aos="fade-up">
+
+      <!-- ── Bloque 1: tarjetas del equipo ── -->
+      <h2>El equipo</h2>
+<div class="grid">
+
+  <!-- ── Card Juan José — especialista en hardware ── -->
+  <article class="card">
+    <div class="avatar">JR</div>
+    <h3>Juan José Rojo Rojo</h3>
+    <p class="role"><i class="fa-solid fa-screwdriver-wrench"></i> Mantenimiento e infraestructura física</p>
+    <p>"Soy un técnico en sistemas que siempre ha destacado por mantenimientos físicos efectivos y en gran velocidad, esto les agrada a las personas ya que optimizan lo más valioso que tienen. El tiempo."</p>
+    <ul class="skills">
+      <li>Hardware</li>
+      <li>Instalaciones</li>
+      <li>Redes físicas</li>
+    </ul>
+    <!-- Gráfica radar de habilidades de Juan José -->
+    <div class="chart-wrap">
+      <canvas id="chart-jr" aria-label="Habilidades de Juan José Rojo" role="img"></canvas>
+    </div>
+  </article>
+
+  <!-- ── Card Miguel Ángel — desarrollador ── -->
+  <article class="card">
+    <div class="avatar">MC</div>
+    <h3>Miguel Ángel Cárdenas Muñoz</h3>
+    <p class="role"><i class="fa-solid fa-code"></i> Desarrollo de software y diseño web</p>
+    <p>"Como técnico enfocado en desarrollo, durante mi vida me ha interesado poder priorizar la calidad sobre la velocidad, de esta forma satisfacer a las personas desde el primer momento donde vean su ecosistema digital."</p>
+    <ul class="skills">
+      <li>Software</li>
+      <li>Diseño web</li>
+      <li>Código limpio</li>
+    </ul>
+    <!-- Gráfica radar de habilidades de Miguel Ángel -->
+    <div class="chart-wrap">
+      <canvas id="chart-mc" aria-label="Habilidades de Miguel Ángel Cárdenas" role="img"></canvas>
+    </div>
+  </article>
+
+  <!-- ── Card Samuel — analista de datos ── -->
+  <article class="card">
+    <div class="avatar">SY</div>
+    <h3>Samuel David Yánez Machado</h3>
+    <p class="role"><i class="fa-solid fa-database"></i> Análisis de sistemas y bases de datos</p>
+    <p>"Me considero un técnico versátil que entiende los sistemas no solo desde la superficie sino desde la profundidad y complejidad de los datos, asegurando que un sistema sea seguro y sin 'huecos' desde el inicio."</p>
+    <ul class="skills">
+      <li>Bases de datos</li>
+      <li>Análisis</li>
+      <li>Infraestructura</li>
+    </ul>
+    <!-- Gráfica radar de habilidades de Samuel -->
+    <div class="chart-wrap">
+      <canvas id="chart-sy" aria-label="Habilidades de Samuel Yánez" role="img"></canvas>
+    </div>
+  </article>
+
+</div>
+      </div>
+      <!-- ── Fin bloque equipo ── -->
+
+
+      <!-- ── Bloque 2: conocimientos generales del equipo ── -->
+      <h2 style="margin-top: 64px;">Conocimientos y tecnologías de servicio</h2>
+      <div class="grid">
+
+        <article class="card">
+          <h3><i class="fa-solid fa-globe"></i> Desarrollo web</h3>
+          <p>Creación de páginas web con PHP, HTML, CSS y JavaScript, conectadas a bases de datos diseñadas en MySQL.</p>
+        </article>
+
+        <article class="card">
+          <h3><i class="fa-solid fa-screwdriver-wrench"></i> Mantenimientos</h3>
+          <p>Mantenimientos preventivos y correctivos de equipos de cómputo, redes físicas e instalaciones.</p>
+        </article>
+
+        <article class="card">
+          <h3><i class="fa-solid fa-chalkboard-user"></i> Asesorías</h3>
+          <p>Orientación técnica personalizada y soporte en el uso de herramientas digitales y sistemas.</p>
+        </article>
+
+      </div>
+      <!-- ── Fin bloque conocimientos ── -->
+
+
+      <!-- ── Bloque 3: proyectos reales con imágenes ── -->
+      <h2 id="proyectos-realizados" style="margin-top: 64px; margin-bottom: 32px;">Proyectos realizados</h2>
+      <div class="grid projects-grid">
+
+        <!-- Proyecto 1: Mascoexóticos — plataforma web -->
+        <article class="card project-card" data-aos="fade-up">
+          <!-- Imagen captura del proyecto -->
+          <div class="project-card__img">
+            <img src="img/Mascoexoticos.png" alt="Plataforma web Mascoexóticos" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <!-- Etiqueta de tecnologías usadas -->
+            <span class="project-tag">PHP · MySQL</span>
+            <h3>Mascoexóticos</h3>
+            <p>Plataforma web para la publicación y gestión de mascotas exóticas. Incluye registro de animales, perfiles de usuario y sistema de contacto entre compradores y vendedores.</p>
+            <!-- Autor del proyecto -->
+            <p class="project-author"><i class="fa-solid fa-user"></i> Miguel Ángel Cárdenas</p>
+          </div>
+        </article>
+
+        <!-- Proyecto 2: SíPaga — sistema de loterías -->
+        <article class="card project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card__img">
+            <img src="img/SIpaga.PNG" alt="Sistema de gestión SíPaga" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">PHP · MySQL</span>
+            <h3>SíPaga</h3>
+            <p>Sistema completo de gestión para loterías. Administra ventas, devoluciones, recaudos, solicitudes, estadísticas y recursos humanos desde un panel de control centralizado.</p>
+            <p class="project-author"><i class="fa-solid fa-users"></i> Equipo FixGroup.SOS</p>
+          </div>
+        </article>
+
+        <!-- Proyecto 3: Structa Brain — página interactiva -->
+        <article class="card project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card__img">
+            <img src="img/Structa_Brain.PNG" alt="Página interactiva Structa Brain" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">HTML · CSS · JS</span>
+            <h3>Structa Brain</h3>
+            <p>Aplicación web interactiva enfocada en optimización de tiempos mediante automatización lógica de textos. Diseñada con enfoque en experiencia de usuario y documentación técnica.</p>
+            <p class="project-author"><i class="fa-solid fa-user"></i>Samuel David Yánez Machado</p>
+          </div>
+        </article>
+
+        <!-- Proyecto 4: Mantenimiento HP — ocupa el ancho completo -->
+        <article class="card project-card project-card--wide" data-aos="fade-up">
+          <!-- Dos imágenes lado a lado: antes y durante el mantenimiento -->
+          <div class="project-card__img project-card__img--side">
+            <img src="img/portatil.png" alt="Laptop HP antes del mantenimiento" loading="lazy" />
+            <img src="img/Portatil_2.png" alt="Laptop HP durante el mantenimiento correctivo" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">Hardware · Mantenimiento correctivo</span>
+            <h3>Mantenimiento correctivo — HP Laptop</h3>
+            <p>Diagnóstico, desmontaje completo y reparación de portátil HP. Intervención a nivel de tarjeta madre, módulos de RAM, discos y sistema de refrigeración. Equipo devuelto en óptimas condiciones de funcionamiento.</p>
+            <p class="project-author"><i class="fa-solid fa-user"></i> Juan José Rojo</p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Visión a futuro del proyecto -->
+<div class="future-wrap" data-aos="fade-up">
+  <h3 class="org-title" style="margin-top: 2.5rem;">
+    <i class="fa-solid fa-rocket"></i> ¿Hacia dónde vamos?
+  </h3>
+  <div class="future-grid">
+
+    <div class="future-card">
+      <i class="fa-solid fa-robot"></i>
+      <strong>v2.0 — Portal de servicios con IA</strong>
+      <p>Un asistente inteligente que diagnostique el problema del cliente antes de contactarnos, agilizando la atención a ustedes desde el primer mensaje.</p>
+    </div>
+
+    <div class="future-card">
+      <i class="fa-solid fa-calendar-days"></i>
+      <strong>v2.1 — Agendamiento en línea</strong>
+      <p>Sistema de citas integrado para que los clientes reserven su servicio directamente desde la página, con confirmación inmediata por nuestra parte.</p>
+    </div>
+
+    <div class="future-card">
+      <i class="fa-solid fa-file-invoice"></i>
+      <strong>v2.2 — Panel de seguimiento de servicios</strong>
+      <p>Área privada donde cada cliente pueda ver el estado de su servicio, historial de trabajos realizados y facturas generadas o reclamos con sistema de tickets.</p>
+    </div>
+  </div>
+</div>
+      <!-- ── Fin bloque proyectos ── -->
+
+    </section>
+    <!-- ── Fin sección #projects ── -->
+
+
+    <!-- ============================================
+         CONTACT — formulario de contacto
+    ============================================= -->
+    <!-- ============================================
+     CONTACT — datos de contacto directo
+============================================= -->
+<section id="contact" class="contact container" data-aos="fade-up">
+  <h2>Contacto</h2>
+  <p>¿Tienes un proyecto, necesitas soporte o simplemente quieres saber más? Escríbenos directamente.</p>
+
+  <ul class="contact__list">
+
+    <li class="contact__item">
+      <span class="contact__icon"><i class="fa-solid fa-envelope"></i></span>
+      <div>
+        <strong>Correo electrónico</strong>
+        <a href="mailto:FixGroup.SOS@gmail.com">FixGroup.SOS@gmail.com</a>
+      </div>
+    </li>
+
+    <li class="contact__item">
+      <span class="contact__icon"><i class="fa-brands fa-whatsapp"></i></span>
+      <div>
+        <strong>WhatsApp</strong>
+        <a href="https://wa.me/573054461587" target="_blank" rel="noopener">+57 305 446 1587</a>
+      </div>
+    </li>
+
+    <li class="contact__item">
+      <span class="contact__icon"><i class="fa-solid fa-location-dot"></i></span>
+      <div>
+        <strong>Ubicación</strong>
+        <span>Medellín, Colombia</span>
+      </div>
+    </li>
+  </ul>
+
+  <!-- Encuesta de satisfacción -->
+<div class="survey-wrap" data-aos="fade-up">
+  <h3 class="org-title" style="margin-top: 2rem;">
+    <i class="fa-solid fa-star"></i> ¿Ya tomaste algun servicio con nosotros?
+  </h3>
+  <p style="color: var(--muted); font-size: 14px; margin-bottom: 1rem;">
+    Tu opinión nos ayuda a mejorar. Tómate un momento para calificarnos.
+  </p>
+  <a href="https://docs.google.com/forms/d/1Ckd9-IGFL7LGzXgG2yP0xgpzjmkXJ07980xernCtLB4/viewform"
+     target="_blank"
+     rel="noopener"
+     class="btn primary">
+    <i class="fa-solid fa-clipboard-list"></i> Responder encuesta
+  </a>
+</div>
+</section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER — pie de página
+  ============================================= -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>&copy; <span id="year"></span> FixGroup.SOS. Servicios y asesorías</p>
+      <div class="social">
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS de AOS — inicializa las animaciones al hacer scroll -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+    integrity="sha512-1zj1mK6vX6b3J3NwXG0rZ9G8eM9i5Qv1l3m8S4u7T0x5K7w1d8h6d3f4g0h1k2l3m4n5o6p7q8r9s0t1u2v3w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- Script principal del sitio -->
+  <script src="script.js"></script>
+
+</body>
+</html>
